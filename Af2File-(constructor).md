@@ -13,4 +13,4 @@ Constructor; to create an instance of the Af2File class, use the standard syntax
 **Example**  
 The following code creates an instance of the Af2File class:
 
-`var errorLog = new Af2File("/logs/error.txt");`
+`var errorLog = new Af2File('/logs/error.txt');`
