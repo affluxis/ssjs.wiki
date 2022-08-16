@@ -5,3 +5,4 @@ The Af2File class lets applications write to the server’s file system. This is
 * The Af2File object path follows the URI convention. Access is denied if a path contains a backslash (\) or if a dot (.) or two dots (..) is the only
 string component found between path separators.
 * Root objects cannot be renamed or deleted. For example, if a path using the slash (/) is used to create a File object, the application folder is mapped.
+* The Af2File object invokes the Af2Application.onStatus event handler to report errors when the Af2File class methods fail.
