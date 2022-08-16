@@ -1,8 +1,8 @@
 **Usage**  
-`Af2Application.acceptConnection(clientObj);`
+`Af2Application.acceptConnection(clientObj)`
 
 **Parameters**  
-`clientObj ` - A client to accept.
+`clientObj` - A client to accept.
 
 **Returns**  
 Nothing.
