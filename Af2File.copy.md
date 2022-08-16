@@ -8,7 +8,7 @@
 A Boolean value indicating whether the file or directory was copied successfully (`true`) or not (`false`).
 
 **Description**  
-Method; copies a file or directory to a different location or copies it to the same location with a different name. The method returns `false` if the source file or directory doesn't exist.
+Method; copies a file or directory to a different location or copies it to the same location with a different name. The method returns `false` if the source file or directory or target directory doesn't exist.
 
 **Example**  
 The following code copies the file set by `myFileObj `file object to the location provided by the parameter:
