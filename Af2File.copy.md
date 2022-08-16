@@ -8,11 +8,17 @@
 A Boolean value indicating whether the file as copied successfully (`true`) or not (`false`).
 
 **Description**  
-Method; copies a file to a different location or copies it to the same location with a different file name. The method returns `false` if the source file doesn't exist or if the source file is a directory.
+Method; copies a file or a directory to a different location or copies it to the same location with a different name. The method returns `false` if the source file or directory doesn't exist.
 
-Example
+**Example**  
 The following code copies the file set by `myFileObj `file object to the location provided by the parameter:
 
 `if (myFileObj.copy('/logs/backup/hello.log)) {`  
+  `// Do something here.`  
+`}`
+
+The following code copies the directory set by `myFileObj `file object to the location provided by the parameter:
+
+`if (myFileObj.copy('/logs/backup/)) {`  
   `// Do something here.`  
 `}`
