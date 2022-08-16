@@ -1,5 +1,5 @@
 **Usage**  
-`fileObject = new Af2File(name);`
+`fileObject = new Af2File(name)`
 
 **Parameters**  
 `name` - Specifies the name of the file or directory. The name can contain only UTF-8 encoded characters; high byte values can be encoded using the URI character encoding scheme.
