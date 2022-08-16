@@ -1,0 +1,2 @@
+**Usage**  
+`fileObject.copy(name)`
