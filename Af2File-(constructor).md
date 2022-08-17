@@ -2,10 +2,10 @@
 `fileObject = new Af2File(name)`
 
 **Parameters**  
-`name` - Specifies the name of the file or directory. The name can contain only UTF-8 encoded characters; high byte values can be encoded using the URI character encoding scheme.
+`name` - Specifies the name of the file or directory. The name can contain only UTF-8 encoded characters.
 
 **Returns**  
-A Af2File object if successful; otherwise, `undefined`.
+A Af2File object.
 
 **Description**  
 Constructor; to create an instance of the Af2File class, use the standard syntax for object creation.
