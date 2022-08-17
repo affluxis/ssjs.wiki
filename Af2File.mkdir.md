@@ -13,6 +13,6 @@ Method; creates a directory in the file directory.
 **Example**  
 The following example creates a logs directory in the myFileObject instance:
 
-`if(myFileObject.mkdir("logs")) {`  
+`if(myFileObject.mkdir('logs')) {`  
   `// Do something if a logs directory is created successfully.`  
 `}`
