@@ -31,5 +31,5 @@ You can also add properties to `prototype`, as shown in the following example:
 The methods are available to an application instance, so within `Af2Application.onConnect`, which is passed a `clientObj` argument, you can write the following code:
 
 `Af2Application.onConnect = function(clientObj) {`  
-  `var clientID = clientObj.createUniqueID();`  
+  `var clientID = clientObj.createUniqueID(clientObj.id);`  
 `};`
