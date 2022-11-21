@@ -2,7 +2,7 @@
 `fileObject.mkdir(newDir)`
 
 **Parameters**  
-`newDir` - A string indicating the name of the new directory. This name is relative to the current File object instance.
+`newDir` - A string indicating the name of the new directory. This name is relative to the current Af2File object instance.
 
 **Returns**  
 A Boolean value indicating success (`true`) or failure (`false`).
