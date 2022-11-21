@@ -3,3 +3,6 @@ Server-Side Communication JavaScript is a scripting language on the server that 
 **Using server-side JavaScript**  
 To use server-side JavaScript with a server application, you write the code, copy the script into the appropriate server directory, and run the client application that connects to the server. Create the server-side JavaScript file and name it main.asc. All JavaScript code that is embedded in the script file and not inside a function body executes once when the application is loaded but before the `application.onAppStart` event handler is called.
 
+**To install and test the server-side ActionScript file, do the following:**
+1. Locate the applications directory.
+2. Create a subdirectory in the server-side application directory called _appName_, where _appName_ is a name you choose as the filename of your application. You must pass this name as a parameter to the `Af2NetConnection.connect` method in the client-side runtime.
