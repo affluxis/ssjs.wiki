@@ -33,4 +33,4 @@ The following code should appear on the client side:
 `};`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.accepConnection](https://github.com/affluxis/af2_sscjs/wiki/Af2Application.acceptConnection)
