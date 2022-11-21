@@ -8,17 +8,13 @@
 Nothing.
 
 **Description**  
-Method; accepts the connection call from a client to the server. The `Af2Application.onConnect` event handler is invoked on the server side to notify a script when `Af2NetConnection.connect` is called from the client side. You can use the `Af2Application.acceptConnection` method inside an `Af2Application.onConnect` event handler to accept a connection from a client. You can use the `Af2Application.acceptConnection` method outside an `Af2Application.onConnect` event handler to accept a client connection that had been placed in a pending state (for example, to verify a user
-name and password).
+Method; causes the server to terminate a client connection to the application instance. When this method is called, `Af2NetConnection.onStatus` is invoked on the client side with a status message of `Af2NetConnection.Connection.Closed`. The `Af2Application.onDisconnect` method is also invoked.
 
 **Example**  
-The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
+This example calls the `Af2Application.disconnect` method to disconnect all users of an application instance:
 
-`Af2Application.onConnect = function(client1) {`  
-  `// insert code here`  
-  `Af2Application.acceptConnection(client1);`  
-  `client1.call('welcome');`  
-`};`
-
-**See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+`function disconnectAll() {`  
+  `for (var i in Af2Application.clients) {`  
+    `Af2Application.disconnect(Af2Application.clients[i]);`  
+  `}`  
+`}`
