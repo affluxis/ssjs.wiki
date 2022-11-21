@@ -6,20 +6,15 @@
 **Parameters**  
 `clientObj` - A client disconnecting from the application instance.
 
-**Returns**  
-Nothing.
-
 **Description**  
-Method; accepts the connection call from a client to the server. The `Af2Application.onConnect` event handler is invoked on the server side to notify a script when `Af2NetConnection.connect` is called from the client side. You can use the `Af2Application.acceptConnection` method inside an `Af2Application.onConnect` event handler to accept a connection from a client. You can use the `Af2Application.acceptConnection` method outside an `Af2Application.onConnect` event handler to accept a client connection that had been placed in a pending state (for example, to verify a user name and password).
+Event handler; invoked when a client disconnects from the application instance. You can use this event handler to flush any client state information or to notify other users of this event. This event handler is optional.
 
 **Example**  
-The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
+This example uses an anonymous function and assigns it to the `Af2Application.onDisconnect` event handler:
 
-`Af2Application.onConnect = function(client1) {`  
-  `// insert code here`  
-  `Af2Application.acceptConnection(client1);`  
-  `client1.call('welcome');`  
+`// This code should be placed in the global scope.`  
+`Af2Application.onDisconnect = function(client) {  `  
+  `// Do all the client-specific disconnect logic...  `  
+  `// insert code here  `  
+  `trace('user disconnected');  `  
 `};`
-
-**See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
