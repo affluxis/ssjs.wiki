@@ -10,6 +10,6 @@ To use server-side JavaScript with a server application, you write the code, cop
 3. Place the main.asc file in the _appName_ directory.
 4. The client-side runtime must contain code that passes _appName_ to the `connect` method of the Af2NetConnection object, as shown in the following example:
 
-`nc = new Af2NetConnection();  
-nc.connect('subdomain.domain.com/vhost/myFppName');`
+`nc = new Af2NetConnection();  `
+`nc.connect('subdomain.domain.com/vhost/myFppName');`
 
