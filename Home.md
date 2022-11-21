@@ -10,6 +10,10 @@ To use server-side JavaScript with a server application, you write the code, cop
 3. Place the main.asc file in the _appName_ directory.
 4. The client-side runtime must contain code that passes _appName_ to the `connect` method of the Af2NetConnection object, as shown in the following example:
 
-`nc = new Af2NetConnection();  `
-`nc.connect('subdomain.domain.com/vhost/myFppName');`
+`nc = new Af2NetConnection();`  
+`nc.connect('subdomain.domain.com/vhost/myAppName');`
+
+**Specifying instances**
+
+By specifying a unique application instance name after an application name, you can run multiple instances of a single application. For example, subdomain.domain.com/vhost/support/session215 specifies a customer support application named "support" and refers to a specific session of that application named "session215". All users who connect to the same instance name can communicate with each other by referencing the same streams or shared objects. Only one level of application instance is supported.
 
