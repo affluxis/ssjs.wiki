@@ -11,7 +11,7 @@ A Boolean value indicating whether the write was successful (`true`) or not (`fa
 Method; writes byte text to a file.
 
 **Example**  
-The following example writes byte text to myFileObject file:
+The following example writes byte text to `myFileObject` file:
 
 `myFileObject.writeByte('hex');`
 
