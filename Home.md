@@ -7,4 +7,9 @@ To use server-side JavaScript with a server application, you write the code, cop
 **To install and test the server-side ActionScript file, do the following:**
 1. Locate the applications directory.
 2. Create a subdirectory in the server-side application directory called _appName_, where _appName_ is a name you choose as the filename of your application. You must pass this name as a parameter to the `Af2NetConnection.connect` method in the client-side runtime.
-3. Place the main.asc file in the _appName_ directory
+3. Place the main.asc file in the _appName_ directory.
+4. The client-side runtime must contain code that passes _appName_ to the `connect` method of the Af2NetConnection object, as shown in the following example:
+
+`nc = new Af2NetConnection();`
+`nc.connect('subdomain.domain.com/vhost/myFppName');`
+
