@@ -1,5 +1,5 @@
 **Usage**  
-`Af2File.toString()`
+`myFileObject.toString()`
 
 **Returns**  
 A string.
