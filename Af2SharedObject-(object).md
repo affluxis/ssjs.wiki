@@ -1,0 +1,1 @@
+Shared objects let you share data between multiple client runtimes in real time.
