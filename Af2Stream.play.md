@@ -22,27 +22,32 @@ You can combine multiple streams to create a playlist for clients. The server-si
 * a canvas is the main playback area where sources are appended/removed
 * layout can be applied to all sources adhering to the following format
 
-[
-  0: {
-    isAspectRatio: false,
-    align: 'bottom/bottomCenter/center/left/right/top/topCenter',
-    height: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
-    name: 'source',
-    paddingBottom: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
-    paddingLeft: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
-    paddingRight: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
-    paddingTop: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
-    width: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 }
-  }
-];
+`[`  
+  `0: {`  
+    `isAspectRatio: false,`  
+    `align: 'bottom/bottomCenter/center/left/right/top/topCenter',`  
+    `height: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },`  
+    `name: 'source',`  
+    `paddingBottom: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },`  
+    `paddingLeft: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },`  
+    `paddingRight: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },`  
+    `paddingTop: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },`  
+    `width: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 }`  
+  `}`  
+`];`
 
-`index` - Number; the ordering of a source. The lower the value the lower the source becomes on a canvas. The highest index brings the source to top of all others in case it is superimposed
-`isAspectRatio` - Boolean; use this switch to control wether a source is to fill in the allocated area or show in full
-`align` - String; set source alignment relative to canvas
+`index` - Number; the ordering of a source. The lower the value the lower the source becomes on a canvas. The highest index brings the source to top of all others in case it is superimposed  
+`isAspectRatio` - Boolean; use this switch to control wether a source is to fill in the allocated area or show in full  
+`align` - String; set source alignment relative to canvas  
+`height` - Object; the height of the source
+`canvasOperation` - String; math operation relative to canvas  
+`canvasValue` - Number; a value to apply to `canvasOperation` 
+`operation` -  String; a static operation to apply to source dimensions non-relative to canvas
+`value` -  Number; a value to apply to `operation` 
+`name` - String; the name of the source to append to a playlist within the application instance
 
 
-
-When doing layout math, mind not to trespass canvas height/width numbers.
+When doing layout math, mind not to trespass canvas height/width numbers. If canvasOperation or operation is not specified it won't be applied.
 
 **Example**  
 The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
