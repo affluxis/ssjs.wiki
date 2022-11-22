@@ -36,12 +36,12 @@ You can combine multiple streams to create a playlist for clients. The server-si
   `}`  
 `];`
 
-`index` - Number; the ordering of a source. The lower the value the lower the source becomes on a canvas. The highest index brings the source to top of all others in case it is superimposed  
+`index` - Number; the ordering of a source. The lower the value the lower the source moves on a canvas. The highest index brings the source to the top of all others in case it is superimposed  
 `isAspectRatio` - Boolean; use this switch to control wether a source is to fill in the allocated area or show in full  
 `align` - String; set source alignment relative to canvas  
 `height` - Object; the height of the source  
 `canvasOperation` - String; math operation relative to canvas  
-`canvasValue` - Number; a value to apply to `canvasOperation` 
+`canvasValue` - Number; a value to apply to `canvasOperation`  
 `operation` -  String; a static operation to apply to source dimensions non-relative to canvas  
 `value` -  Number; a value to apply to `operation` 
 `name` - String; the name of the source to append to a playlist within the application instance  
