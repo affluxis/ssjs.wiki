@@ -20,7 +20,29 @@ You can combine multiple streams to create a playlist for clients. The server-si
 
 * you may play as many sources on a canvas as needed
 * a canvas is the main playback area where sources are appended/removed
-* layout can be applied to all sources according to the following format
+* layout can be applied to all sources adhering to the following format
+
+[
+  0: {
+    isAspectRatio: false,
+    align: 'bottom/bottomCenter/center/left/right/top/topCenter',
+    height: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
+    name: 'source',
+    paddingBottom: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
+    paddingLeft: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
+    paddingRight: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
+    paddingTop: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 },
+    width: { canvasOperation: 'divideHeight/divideWidth/equalHeight/equalWidth/multiplyHeight/multiplyWidth/subtractHeight/subtractWidth', canvasValue: 0, operation: 'add/subtract', value: 0 }
+  }
+];
+
+`index` - Number; the ordering of a source. The lower the value the lower the source becomes on a canvas. The highest index brings the source to top of all others in case it is superimposed
+`isAspectRatio` - Boolean; use this switch to control wether a source is to fill in the allocated area or show in full
+`align` - String; set source alignment relative to canvas
+
+
+
+When doing layout math, mind not to trespass canvas height/width numbers.
 
 **Example**  
 The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
