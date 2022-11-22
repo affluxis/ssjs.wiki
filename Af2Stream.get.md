@@ -1,0 +1,19 @@
+**Usage**  
+`Stream.get(name)`
+
+**Parameters**  
+`name` - The name of the stream instance to return.
+
+**Returns**  
+A reference to a stream instance.
+
+**Description**  
+Method (static); returns a reference to a Af2Stream object. If the requested object is not found, a new instance is created.
+
+**Example**  
+This example gets the stream `foo` and assigns it to the variable `playStream`. It then calls the `Af2Stream.play` method from `playStream`.
+
+`function onProcessCmd(cmd) {`  
+  `var playStream = Af2Stream.get('foo');`  
+  `playStream.play('live');`  
+`}`
