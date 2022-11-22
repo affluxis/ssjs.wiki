@@ -1,1 +1,11 @@
-Shared objects let you share data between multiple client runtimes in real time.
+Shared objects let you share data between multiple client runtimes in real time. Shared objects can be persistent on the server and you can think of these objects as real-time data transfer devices. The following list describes common ways to use shared objects:
+
+* Storing and sharing data on a server
+
+A shared object can store data on the server for other clients to retrieve. For example, you can open a remote shared object, such as a phone list, that is persistent on the server. Whenever a client makes a change to the shared object, the revised data is available to all clients that are currently connected to the object or that connect to it later.
+
+* Sharing data in real time
+
+A shared object can share data among multiple clients in real time. For example, you can open a shared object that stores real-time data (such as a list of users connected to a chat room) that is visible to all clients connected to the object. When a user enters or leaves the chat room, the object is updated and all clients that are connected to the object see the revised list of chat room users.
+
+Every shared object is identified by a unique name and contains a list of name-value pairs, called properties, just like any other client object. A name must be a unique string and a value can be any generic object data type. All shared objects have a _data_ property. Any property of the data property can be shared and is called a _slot_. A shared object is owned by an application instance. The slot of a shared object can be modified by multiple clients or by the server simultaneously; there is no conflict on the server side when a shared object is modified. For example, a call to `Af2SharedObject.getProperty` returns the latest value and a call to `Af2SharedObject.setProperty` assigns a new value for the named slot. Any change to a shared object results in notification to all the clients that are currently subscribed to the shared object. When you get a reference to a shared object owned by a remote application instance, any changes made to the object are sent to the instance that owns the object. The success or failure of any changes are sent using the `Af2SharedObject.onSync` event handler, if it is defined.
