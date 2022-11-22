@@ -47,7 +47,7 @@ You can combine multiple streams to create a playlist for clients. The server-si
 `name` - String; the name of the source to append to a playlist within the application instance  
 
 
-When doing layout math, mind not to trespass canvas height/width numbers. If canvasOperation or operation is not specified it won't be applied.
+When doing layout math, mind not to trespass canvas height/width. If `canvasOperation` or `operation` is not specified it won't be applied.
 
 **Example**  
 The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
