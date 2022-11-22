@@ -1,0 +1,1 @@
+The server-side Af2NetConnection object lets you create a two-way connection between an application server. You can use Af2NetConnection objects to create powerful applications; for example, you can get weather information from an application server.
