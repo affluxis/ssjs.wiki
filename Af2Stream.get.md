@@ -17,3 +17,6 @@ This example gets the stream `foo` and assigns it to the variable `playStream`. 
   `var playStream = Af2Stream.get('foo');`  
   `playStream.play('live');`  
 `}`
+
+**See also**  
+[Af2Stream.close](https://github.com/affluxis/af2_sscjs/wiki/Af2Stream.close)
