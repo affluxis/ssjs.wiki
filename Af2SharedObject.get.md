@@ -20,3 +20,6 @@ This example creates a shared object named `foo` inside the function `onProcessC
   `propName = cmd.name;`  
   `shObj.getProperty(propName, cmd.newAddress);`  
 `}`
+
+**See also**  
+[Af2SharedObject.close](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.close)
