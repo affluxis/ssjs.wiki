@@ -78,10 +78,6 @@ Two sources are displayed width divided by 2 aligned vertically side by side:
 
 `s.play([{ name: 'myStream', index: 0, align: 'left', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }, { name: 'bg', index: 1, align: 'right', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }]);`
 
+Two sources are displayed in a PiP (Picture in Picture) mode with the bottom source (index 0) full screen and top source (index 1) superimposed, height and width divided by 3, aligned right with padding from top with 100 units:
 
-
-`Af2Application.onConnect = function(client1) {`  
-  `// insert code here`  
-  `Af2Application.acceptConnection(client1);`  
-  `client1.call('welcome');`  
-`};`
+`s.play([{ name: 'myStream', index: 0, height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'equalWidth' } }, { name: 'bg', index: 1, align: 'right', height: { canvasOperation: 'multiplyHeight', canvasValue: 0.3 }, paddingTop: { operation: 'add', value: 100 },  width: { canvasOperation: 'divideWidth', canvasValue: 3 } }]);`
