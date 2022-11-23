@@ -16,4 +16,4 @@ The following example gets the value of the `name` property and passes it to the
 `value = sharedInfo.getProperty(name);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect)
+[Af2SharedObject.setProperty](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.setProperty)
