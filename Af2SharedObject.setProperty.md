@@ -20,4 +20,4 @@ This example uses the `Af2SharedObject.setProperty` method to create the propert
 `}`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect)
+[Af2SharedObject.getProperty](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.getProperty)
