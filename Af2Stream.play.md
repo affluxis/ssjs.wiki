@@ -76,6 +76,8 @@ The source is displayed width divided by 2 with 300 units subtracted and height 
 
 Two sources are displayed width divided by 2 aligned vertically side by side:
 
+`s.play([{ name: 'myStream', index: 0, align: 'left', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }, { name: 'bg', index: 1, align: 'right', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }]);`
+
 
 
 `Af2Application.onConnect = function(client1) {`  
