@@ -49,10 +49,30 @@ You can combine multiple streams to create a playlist for clients. The server-si
 When doing layout math, mind not to trespass canvas height/width. If `canvasOperation` or `operation` is not specified it won't be applied.
 
 **Example**  
-The following example adds a source to the playlist full screen. The two commands are equal:
+The following commands add source(s) to the playlist.
+
+The source is displayed full screen. The two commands are equal:
 
 `s.play('myStream');`  
 `s.play([{ name: 'myStream', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'equalWidth' } }]);`
+
+The source is displayed with height and width divided by 2 relative to the canvas (centred by default):
+
+`s.play([{ name: 'myStream', height: { canvasOperation: 'divideHeight', canvasValue: 2 }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }]);`
+
+The source is displayed divided by 2 height and width relative to the canvas aligned top right:
+
+`s.play([{ name: 'myStream', align: 'right', height: { canvasOperation: 'divideHeight', canvasValue: 2 }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }]);`
+
+The source is displayed width divided by 2 and height divided by 3 relative to the canvas aligned bottom right:
+
+s.play([{ name: 'myStream', align: 'right', height: { canvasOperation: 'multiplyHeight', canvasValue: 0.3 }, paddingLeft: { canvasOperation: 'multiplyWidth', canvasValue: 0.685 }, paddingTop: { canvasOperation: 'multiplyHeight', canvasValue: 0.675 }, width: { canvasOperation: 'divideWidth', canvasValue: 2 } }]);
+
+The source is displayed width divided by 2 with 300 units subtracted and height divided by 3 relative to the canvas aligned bottom centre:
+
+`s.play([{ name: 'myStream', align: 'bottomCenter', height: { canvasOperation: 'multiplyHeight', canvasValue: 0.3 }, width: { canvasOperation: 'divideWidth', canvasValue: 2, operation: 'subtract', value: 300 } }]);`
+
+
 
 `Af2Application.onConnect = function(client1) {`  
   `// insert code here`  
