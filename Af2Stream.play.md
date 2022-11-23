@@ -43,14 +43,16 @@ You can combine multiple streams to create a playlist for clients. The server-si
 `canvasOperation` - String; math operation relative to canvas  
 `canvasValue` - Number; a value to apply to `canvasOperation`  
 `operation` -  String; a static operation to apply to source dimensions non-relative to canvas  
-`value` -  Number; a value to apply to `operation` 
+`value` -  Number; a value to apply to `operation`   
 `name` - String; the name of the source to append to a playlist within the application instance  
-
 
 When doing layout math, mind not to trespass canvas height/width. If `canvasOperation` or `operation` is not specified it won't be applied.
 
 **Example**  
-The following example uses the `Af2Application.acceptConnection` method to accept the connection from client1:
+The following example adds a source to the playlist full screen. These two commands are equal:
+
+`s.play('myStream');`  
+`s.play([{ name: 'myStream', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'equalWidth' } }]);`
 
 `Af2Application.onConnect = function(client1) {`  
   `// insert code here`  
