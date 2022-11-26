@@ -16,7 +16,7 @@ This example creates a shared object named `foo` inside the function `onProcessC
 
 `function onProcessCmd(cmd) {`  
   `// insert code here`  
-  `var shObj = SharedObject.get("foo", true);`  
+  `var shObj = Af2SharedObject.get("foo", true);`  
   `propName = cmd.name;`  
   `shObj.getProperty(propName, cmd.newAddress);`  
 `}`
