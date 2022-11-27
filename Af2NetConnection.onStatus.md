@@ -8,3 +8,6 @@
 
 **Description**  
 Event handler; is used only to indicate a failed connection. Use this event handler to check for connectivity.
+
+**See also**  
+[Af2NetConnection.call](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.call), [Af2NetConnection.connect](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.connect)
