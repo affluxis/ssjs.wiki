@@ -11,4 +11,4 @@ Method; executes a method on a ffmpeg instance.
 This example calls the `Af2Ffmpeg.send` method to execute the command.
 
 `var myFf = Af2Ffmpeg.get('foo');`  
-`myFf.send('-y /opt/video.mp4 /opt/out.mp4');`
+`myFf.send('-y -i /opt/video.mp4 /opt/out.mp4');`
