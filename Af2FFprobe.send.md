@@ -8,7 +8,7 @@
 Method; executes a method on a ffprobe instance.
 
 **Example**  
-This example calls the `Af2Ffprobe.send` method to execute the command.
+This example calls the `Af2FFprobe.send` method to execute the command.
 
-`var myFf = Af2Ffprobe.get('foo');`  
+`var myFf = Af2FFprobe.get('foo');`  
 `myFf.send('-i /opt/video.mp4');`
