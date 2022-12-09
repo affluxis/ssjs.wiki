@@ -5,9 +5,6 @@
 `clientObj` - A client to reject.  
 `errObj` - An object of any type that is sent to the client, explaining the reason for rejection. The `errObj` object is available in client-side scripts as the `application` property of the information object that is passed to the `Af2Application.onStatus` call when the connection is rejected.
 
-**Returns**  
-Nothing.
-
 **Description**  
 Method; rejects the connection call from a client to the server. The `Af2Application.onConnect` event handler notifies a script when a new client is connecting. In the function assigned to `Af2Application.onConnect`, you can either accept or reject the connection. You can also define a function for `Af2Application.onConnect` that calls an application server for authentication. In that case, an application could call `Af2Application.rejectConnection` from the application server’s response callback to disconnect the client from the server.
 
