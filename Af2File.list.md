@@ -1,9 +1,6 @@
 **Usage**  
 `fileObject.list(filter)`
 
-**Parameters**  
-None.
-
 **Returns**  
 An Array object containing all the file and directory objects in the current directory.
 
