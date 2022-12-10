@@ -11,3 +11,6 @@ Constructor; creates a new instance of the Af2NetConnection object.
 The following example creates a new instance of the Af2NetConnection object:
 
 `newNC = new Af2NetConnection();`
+
+**See also**  
+[Af2NetConnection.connect](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.connect)
