@@ -18,4 +18,4 @@ The following example writes data about the result of a server-to-server (return
 `}`
 
 **See also**  
-[Af2NetConnection.call](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.call), [Af2NetConnection.connect](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.connect)
+[Af2NetConnection.call](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.call), [Af2NetConnection.connect](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.connect), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.onStatus)
