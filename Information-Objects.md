@@ -1,16 +1,6 @@
-The Af2Application, Af2FFmpeg, Af2FFprobe, Af2File, and Af2NetConnectionm objects provide an onStatus/onResult event handler that uses an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned. An information object has the following properties: `level`, `code`, and `descript`. All information objects have level and code properties, but only some have the description properties, and/or other properties, such as `name`. The following tables list the `code` and `level` properties as well as the meaning of each information object.
+The Af2FFmpeg, Af2FFprobe, Af2File, and Af2NetStream objects provide an onStatus/onResult event handler that uses an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned. An information object has the following properties: `level`, `code`, and `descript`. All information objects have level and code properties, but only some have the description properties, and/or other properties, such as `name`. The following tables list the `code` and `level` properties as well as the meaning of each information object.
 
 **Af2Application information objects**  
-`Af2File.Directory.Copy`, error, Directory copy failed.  
-`Af2File.Directory.Create`, error, Directory create failed.  
-`Af2File.Directory.Remove`, error, Directory deletion failed.  
-`Af2File.Directory.Rename`, error, Directory rename failed.  
-`Af2File.File.Copy`, error, File copy failed.  
-`Af2File.File.Remove`, error, File deletion failed.  
-`Af2File.File.Rename`, error, File rename failed.  
-`Af2File.File.WriteByte`, error, File write byte failed.  
-`Af2File.File.WriteText`, error, File write text failed.  
-
 `Af2FFmpeg.Command.Error`, error, FFmpeg execution failed.  
 `Af2FFmpeg.Command.Complete`, status, FFmpeg command execution completed.  
 `Af2FFmpeg.Command.Processing`, status, FFmpeg command execution process.  
@@ -21,3 +11,17 @@ The Af2Application, Af2FFmpeg, Af2FFprobe, Af2File, and Af2NetConnectionm object
 `Af2FFprobe.Command.Processing`, status, FFprobe command execution process.  
 `Af2FFprobe.Command.Start`, status, FFprobe command started execution.  
 
+`Af2File.Directory.Copy`, error, Directory copy failed.  
+`Af2File.Directory.Create`, error, Directory create failed.  
+`Af2File.Directory.Remove`, error, Directory deletion failed.  
+`Af2File.Directory.Rename`, error, Directory rename failed.  
+`Af2File.File.Copy`, error, File copy failed.  
+`Af2File.File.Remove`, error, File deletion failed.  
+`Af2File.File.Rename`, error, File rename failed.  
+`Af2File.File.WriteByte`, error, File write byte failed.  
+`Af2File.File.WriteText`, error, File write text failed.  
+
+`Af2NetStream.PLay.Start`, status, Play was started.  
+`Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
+`Af2NetStream.Publish.Start`, status, Publishing has started.  
+`Af2NetStream.Unpublish.Success`, status, Publishing has stopped.  
