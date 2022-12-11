@@ -12,4 +12,4 @@ In this example, `mySO` is attached as a reference to shared object `foo`. When 
 `mySO.close();`  
 
 **See also**  
-[Af2SharedObject.get](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.get)
+[Af2SharedObject.get](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.get), [Af2SharedObject.flush](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.flush)
