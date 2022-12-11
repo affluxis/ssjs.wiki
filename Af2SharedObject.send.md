@@ -18,7 +18,7 @@ The following example is the client-side code that defines the `doSomething` met
 
 `connection = new Af2NetConnection();`  
 `connection.connect('subdomain.domain.com/someApp');`  
-`var x = Af2SharedObject.getRemote('foo', true);`  
+`var x = Af2SharedObject.get('foo', true);`  
 `x.connect(connection);`  
 `x.onResult = function(info) {`  
   `// process the str`  
