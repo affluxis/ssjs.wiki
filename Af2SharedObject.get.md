@@ -22,4 +22,4 @@ This example creates a shared object named `foo` inside the function `onProcessC
 `}`
 
 **See also**  
-[Af2SharedObject.close](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.close)
+[Af2SharedObject.close](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.close), [Af2SharedObject.onSync](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.onSync)
