@@ -25,3 +25,7 @@ The Af2FFmpeg, Af2FFprobe, Af2File, and Af2NetStream objects provide an onStatus
 `Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
 `Af2NetStream.Publish.Start`, status, Publishing has started.  
 `Af2NetStream.Unpublish.Success`, status, Publishing has stopped.  
+
+**Af2SharedObject result objects**  
+`method` - a RMI method name that was issued either by the client or the server.  
+`parameters` - any optional parameters sent along with the invocation.
