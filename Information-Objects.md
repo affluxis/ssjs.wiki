@@ -2,4 +2,11 @@ The Af2Application, Af2FFmpeg, Af2FFprobe, Af2File, and Af2NetConnectionm object
 
 **Af2Application information objects**  
 `Af2File.Directory.Copy`, error, Directory copy failed.  
+`Af2File.Directory.Create`, error, Directory create failed.  
+`Af2File.Directory.Remove`, error, Directory deletion failed.  
+`Af2File.Directory.Rename`, error, Directory rename failed.  
 `Af2File.File.Copy`, error, File copy failed.  
+`Af2File.File.Remove`, error, File deletion failed.  
+`Af2File.File.Rename`, error, File rename failed.  
+`Af2File.File.WriteByte`, error, File write byte failed.  
+`Af2File.File.WriteText`, error, File write text failed.  
