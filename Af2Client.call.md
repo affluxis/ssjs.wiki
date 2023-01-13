@@ -13,7 +13,7 @@ Method; executes a method on the originating client runtime or on another server
 The following example shows a client-side script that defines a function called `random`, which generates a random number:
 
 `nc = new Af2NetConnection();`  
-`nc.connect('subdomain.domain.com/vhost/someApp/someInst');`  
+`nc.connect('subdomain.domain.com/someApp/someInst');`  
 `nc.random = function() {`  
   `return (Math.random());`  
 `};`
