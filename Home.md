@@ -15,7 +15,7 @@ To use server-side JavaScript with a server application, you write the code, cop
 
 **Specifying instances**
 
-By specifying a unique application instance name after an application name, you can run multiple instances of a single application. For example, subdomain.domain.com/vhost/support/session215 specifies a customer support application named "support" and refers to a specific session of that application named "session215". All users who connect to the same instance name can communicate with each other by referencing the same streams or shared objects. Only one level of application instance is supported.
+By specifying a unique application instance name after an application name, you can run multiple instances of a single application. For example, subdomain.domain.com/support/session215 specifies a customer support application named "support" and refers to a specific session of that application named "session215". All users who connect to the same instance name can communicate with each other by referencing the same streams or shared objects. Only one level of application instance is supported.
 
 **Using JavaScript syntax**
 
