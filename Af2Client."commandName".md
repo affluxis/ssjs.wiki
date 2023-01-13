@@ -27,7 +27,7 @@ The `sum` method can then be called from `Af2NetConnection.call` on the client s
 `nc.onResult = function(info) {`  
   `output += 'sum is ' + info.yourProp;`  
 `};`  
-`nc.connect('subdomain.domain.com/vhost/myApp');`  
+`nc.connect('subdomain.domain.com/myApp');`  
 `nc.call('sum', true, { myProp: 'myVal' });`  
 
 The `sum` method can also be called on the server side, as shown here:
