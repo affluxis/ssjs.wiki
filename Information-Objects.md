@@ -21,11 +21,12 @@ The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects pr
 `Af2File.File.WriteByte`, error, File write byte failed.  
 `Af2File.File.WriteText`, error, File write text failed.  
 
+`Af2NetStream.Failed`, error, Playback/publish failed for a reason other than listed.  
 `Af2NetStream.PLay.Start`, status, Play was started.  
-`Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
 `Af2NetStream.Publish.Start`, status, Publishing has started.  
 `Af2NetStream.Unpublish.Success`, status, Publishing has stopped.  
 `descript.audioCodec` - current audio codec of a playing/publishing stream.  
+`descript.info` - extra status information if any.  
 `descript.name` - playing/publishing stream name.  
 `descript.videoCodec` - current video codec of a playing/publishing stream.  
 
