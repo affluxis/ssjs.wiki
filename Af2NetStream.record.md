@@ -11,7 +11,7 @@ A Boolean value: `true` if the `Af2NetStream.record` call is accepted by the ser
 Method; controls the recording state of the stream on the server-side.
 
 **Example**  
-The following commands starts and stops recording a stream.
+The following command starts and stops recording a stream.
 
 `s.record();`  
 `s.record(false);`
