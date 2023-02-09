@@ -25,6 +25,8 @@ The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects pr
 `Af2NetStream.PLay.Start`, status, Play was started.  
 `Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
 `Af2NetStream.Publish.Start`, status, Publishing has started.  
+`Af2NetStream.Record.Start`, status, Recording has started.  
+`Af2NetStream.Record.Stop`, status, Recording has stopped.  
 `Af2NetStream.Unpublish.Success`, status, Publishing has stopped.  
 `descript.audioCodec` - current audio codec of a playing/publishing stream.  
 `descript.info` - extra status information if any.  
