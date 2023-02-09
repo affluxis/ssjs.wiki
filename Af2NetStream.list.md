@@ -9,7 +9,7 @@ Method; returns an object containing all the server-side streams in the applicat
 **Example**  
 This example uses a `for` loop to iterate through each member of the `Af2NetStream.list()` object:
 
-var lst = Af2NetStream.list();
+`var lst = Af2NetStream.list();`  
 `for (var i in lst) {`  
   `trace(i + ':' + lst[i].name);`  
 `}`
