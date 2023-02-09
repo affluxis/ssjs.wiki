@@ -1,5 +1,5 @@
 **Usage**  
-`Stream.get(name)`
+`Af2Stream.get(name)`
 
 **Parameters**  
 `name` - The name of the stream instance to return.
