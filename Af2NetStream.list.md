@@ -4,8 +4,9 @@
 **Description**  
 Method; returns an object containing all the server-side streams in the application instance. The object is a regular JavaScript object. Each object contains the following proprties:
 
-- `name`, the name of the stream in the application instance;  
-- `audioCodec`, the source audio codec;  
+- `name`, the name of the stream in the application instance.  
+- `info`, extra status information if any.  
+- `audioCodec`, the source audio codec.  
 - `videoCodec`, the source video codec.
 
 **Example**  
