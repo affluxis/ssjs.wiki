@@ -31,6 +31,7 @@ The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects pr
 `descript.audioCodec` - current audio codec of a playing/publishing stream.  
 `descript.info` - extra status information if any.  
 `descript.name` - playing/publishing stream name.  
+`descript.recordName` - recorded file name (if any).  
 `descript.videoCodec` - current video codec of a playing/publishing stream.  
 
 **Af2SharedObject result objects**  
