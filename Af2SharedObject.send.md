@@ -1,5 +1,5 @@
 **Usage**  
-`mySo.send(methodName[pN])`
+`mySo.send(methodName, [pN])`
 
 **Parameters**  
 `methodName` - The name of a method on a client shared object instance. For example, if you specify `doSomething`, the client must invoke the `Af2SharedObject.onResult` method, with all the `pN` parameters.  
