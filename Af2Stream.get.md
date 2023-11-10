@@ -2,7 +2,7 @@
 `Af2Stream.get(name)`
 
 **Parameters**  
-`name` - The name of the stream instance to return. 
+`name` - The name of the stream instance to return.   
 `pN` - Optional parameter to specify additional properties for a server-side stream.
 
 **Returns**  
