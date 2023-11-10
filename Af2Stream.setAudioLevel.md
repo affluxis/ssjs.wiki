@@ -3,7 +3,7 @@
 
 **Parameters**  
 `level` - Output audio level for a server-sie stream. Valid values range from 0 to 100.    
-`names` - An optional parameter to specify the list of streams currently appended to the server-side stream. If passed none then output audio level would be applied to all appended streams, otherwise only specified appended streams would be affected.  
+`names` - An optional parameter to specify the list of streams currently appended to the server-side stream. If omitted then output audio level would be applied to all appended streams, otherwise only specified appended streams would be affected.  
 
 **Description**  
 Method; applies appropriate output audio level to all attached streams to a server-side stream. Optional list of attached streams is in a regular Array list - ["stream1"]or["stream1, stream2"].  
