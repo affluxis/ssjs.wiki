@@ -22,4 +22,4 @@ The following example sets the output audio level for 3 specific streams attache
 `}`
 
 **See also**  
-[Af2Stream.setVideo](https://github.com/affluxis/af2_sscjs/wiki/Af2Stream.setVideo)
+[Af2Stream.setVideo](https://github.com/affluxis/af2_sscjs/wiki/Af2Strteam.setVideo)
