@@ -51,7 +51,7 @@ When doing layout math, mind not to trespass canvas height/width. If `canvasOper
 **Example**  
 The following commands add source(s) to the playlist.
 
-The source is displayed full screen. These commands equal:
+The source is displayed full screen. These commands are equal:
 
 `s.play('myStream');`  
 `s.play([{ name: 'myStream', height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'equalWidth' } }]);`  
