@@ -9,7 +9,7 @@
 A reference to a stream instance.
 
 **Description**  
-Method (static); returns a reference to a Af2Stream object. If the requested object is not found, a new instance is created.
+Method (static); returns a reference to a Af2Stream object. If the requested object is not found, a new instance is created. Optional parameters include the following properties: fps - target frames per second (integer, default value:30)
 
 **Example**  
 This example gets the stream `foo` and assigns it to the variable `playStream`. It then calls the `Af2Stream.play` method from `playStream`.
