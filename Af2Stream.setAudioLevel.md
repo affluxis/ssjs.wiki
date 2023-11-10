@@ -6,7 +6,7 @@
 `names` - An optional parameter to specify the list of streams currently appended to the server-side stream. If omitted then output audio level would be applied to all appended streams, otherwise only specified appended streams would be affected.  
 
 **Description**  
-Method; applies appropriate output audio level to all attached streams to a server-side stream. Optional list of attached streams is in a regular Java Script Array list format - `["stream1"]` or `["stream1", "stream2"]`.  
+Method; applies appropriate output audio level to all attached streams to a server-side stream. Optional list of attached streams is in a regular JavaScript Array list format - `["stream1"]` or `["stream1", "stream2"]`.  
 
 **Example**  
 This example sets the output audio level of all streams attached to a server-side stream to 30.  
