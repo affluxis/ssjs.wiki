@@ -1,5 +1,5 @@
 **Usage**  
-`Af2Stream.setVideo(on/off)`
+`s.setVideo(on/off)`
 
 **Parameters**  
 `on/off` - A boolean switch to show/hide output video for the attached steram(s). Default value is `true`.     
