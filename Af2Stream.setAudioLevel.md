@@ -9,13 +9,13 @@
 Method; applies appropriate output audio level to all attached streams to a server-side stream. Optional list of attached streams is in a regular Java Script Array list format - `["stream1"]` or `["stream1", "stream2"]`.  
 
 **Example**  
-This example sets the output audio level of all streams attached to it to 30.  
+This example sets the output audio level of all streams attached to a server-side stream to 30.  
 
 `function onProcessCmd(cmd) {`  
   `s.setAudioLevel(30);`   
 `}`  
 
-The following example sets the output audio level for 3 specific streams attached to it to 45.   
+The following example sets the output audio level for 3 specific streams attached to a server-side stream to 45.   
 
 `function onProcess() {`    
   `s.setAudioLevel(45,["stream1", "stream2", "stream3"]);`  
