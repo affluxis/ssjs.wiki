@@ -2,7 +2,7 @@
 `Af2Stream.setAudioLevel(level[, names])`
 
 **Parameters**  
-`level` - Output audio level for a server-sie stream. Valid values range from 0 to 100.    
+`level` - Output audio level for a server-sie stream. Valid values range from 0 to 100. Defaul value is 100.     
 `names` - An optional parameter to specify the list of streams currently appended to the server-side stream. If omitted then output audio level would be applied to all appended streams, otherwise only specified appended streams would be affected.  
 
 **Description**  
