@@ -18,7 +18,7 @@ This example sets the output audio level of all streams attached to a server-sid
 The following example sets the output audio level for 3 specific streams attached to a server-side stream to 45.   
 
 `function onProcess() {`    
-  `s.setAudioLevel(45,["stream1", "stream2", "stream3"]);`  
+  `s.setAudioLevel(45, ["stream1", "stream2", "stream3"]);`  
 `}`
 
 **See also**  
