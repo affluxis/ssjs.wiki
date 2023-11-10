@@ -17,6 +17,12 @@ This example gets the stream `foo` and assigns it to the variable `playStream`. 
 `function onProcessCmd(cmd) {`  
   `var playStream = Af2Stream.get('foo');`  
   `playStream.play('live');`  
+`}`  
+
+The following example gets the stream `abc` with optional parameters and assigns it to the variable `play2`.
+
+`function onProcess() {`  
+  `var play2 = Af2Stream.get('abc', { fps: 60, bitrate: 125000, height: 640, width: 480 });`  
 `}`
 
 **See also**  
