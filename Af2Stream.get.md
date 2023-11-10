@@ -3,6 +3,7 @@
 
 **Parameters**  
 `name` - The name of the stream instance to return.
+`pN` - Optional parameter to specify additional properties for a server-side stream.
 
 **Returns**  
 A reference to a stream instance.
