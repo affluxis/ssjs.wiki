@@ -20,4 +20,4 @@ This example creates a ffmpeg object named `foo` inside the function `onProcessC
 `}`
 
 **See also**  
-[Af2SharedObject.close](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.close)
+[Af2FFmpeg.send](https://github.com/affluxis/af2_sscjs/wiki/Af2FFmpeg.send)
