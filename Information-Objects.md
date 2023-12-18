@@ -23,6 +23,7 @@ The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects pr
 
 `Af2NetStream.Play.Failed`, error, Playback failed for a reason other than listed.  
 `Af2NetStream.PLay.Start`, status, Play was started.  
+`Af2NetStream.PLay.Stop`, status, Play was stopped.  
 `Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
 `Af2NetStream.Publish.Start`, status, Publishing has started.  
 `Af2NetStream.Record.Start`, status, Recording has started.  
