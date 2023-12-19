@@ -25,4 +25,4 @@ The following example gets the timer `abc` with an optional parameter and assign
 `}`
 
 **See also**  
-[Af2Timer.stop](https://github.com/affluxis/af2_sscjs/wiki/Af2Stream.close)
+[Af2Timer.stop](https://github.com/affluxis/af2_sscjs/wiki/Af2Timer.stop)
