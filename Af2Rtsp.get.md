@@ -14,7 +14,7 @@ Method (static); returns a reference to a Af2Rtsp object. If the requested objec
 This example gets the RTSP stream `foo` and assigns it to the variable `playStream`. It then calls the `Af2Rtsp.play` method from `playStream` to actually create a stream on a server.
 
 `function onProcessCmd(cmd) {`  
-  `var playStream = Af2Stream.get('foo');`  
+  `var playStream = Af2Rtsp.get('foo');`  
   `playStream.play('live');`  
 `}`  
 
