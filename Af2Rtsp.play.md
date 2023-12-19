@@ -10,7 +10,7 @@ Method; creates a RTSP stream from an IP camera or any eligible media source on 
 **Example**  
 The following command creates a RTSP stream on the server-side.  
 
-`war r = Af2Rtsp.get('abc');`  
+`var r = Af2Rtsp.get('abc');`  
 `r.play('live');`  
 
 **See also**  
