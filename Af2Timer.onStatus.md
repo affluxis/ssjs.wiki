@@ -7,4 +7,4 @@
 `infoObject` - An information object.
 
 **Description**  
-Event handler; is used to show current execution flow of a timer command.
+Event handler; is used to notify the script of a repettitive call.  
