@@ -10,4 +10,4 @@ The following example uses the `Af2Timer.start` method to start the server-side 
 `t.start();`
 
 **See also**  
-[Af2Timer.get](https://github.com/affluxis/af2_sscjs/wiki/Af2Timer.get)
+[Af2Timer.onStatus](https://github.com/affluxis/af2_sscjs/wiki/Af2Timer.onStatus)
