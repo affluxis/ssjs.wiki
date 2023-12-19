@@ -2,7 +2,7 @@
 `t.start()`
 
 **Description**  
-Method; starts the server-side timer and releases resources.  
+Method; starts the server-side timer.  
 
 **Example**  
 The following example uses the `Af2Timer.start` method to start the server-side timer:
