@@ -2,7 +2,7 @@
 `t.stop()`
 
 **Description**  
-Method; closes the server-side playlist timer and releases resources. All subsequent repetitive calls are cancelled.  
+Method; closes the server-side timer and releases resources. All subsequent repetitive calls are cancelled.  
 
 **Example**  
 The following example uses the `Af2Timer.stop` method to stop the server-side playlist:
