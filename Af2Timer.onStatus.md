@@ -7,4 +7,4 @@
 `infoObject` - An information object.
 
 **Description**  
-Event handler; is used to notify the script of a repetitive call.  
+Event handler; is used to notify the script of a repetitive function call.  
