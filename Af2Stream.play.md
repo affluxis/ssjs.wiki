@@ -81,3 +81,7 @@ Two sources are displayed width divided by 2 aligned vertically side by side:
 Two sources are displayed in a PiP (Picture in Picture) mode with the bottom source (index 0) full screen and top source (index 1) superimposed, height and width divided by 3, aligned right with padding from top with 100 units:
 
 `s.play([{ name: 'myStream', index: 0, height: { canvasOperation: 'equalHeight' }, width: { canvasOperation: 'equalWidth' } }, { name: 'bg', index: 1, align: 'right', height: { canvasOperation: 'multiplyHeight', canvasValue: 0.3 }, paddingTop: { operation: 'add', value: 100 },  width: { canvasOperation: 'divideWidth', canvasValue: 3 } }]);`
+
+**See also**  
+[Af2Stream.close](https://github.com/affluxis/af2_sscjs/wiki/Af2Stream.close)
+
