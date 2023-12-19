@@ -5,7 +5,7 @@
 `name` - The name of the RTSP stream to be created on the server-side.  
 
 **Description**  
-Method; creates a RTSP stream from an IP camera or any alligible media source on the server-side.  
+Method; creates a RTSP stream from an IP camera or any elligible media source on the server-side.  
 
 **Example**  
 The following command creates a RTSP stream on the server-side.  
