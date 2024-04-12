@@ -20,4 +20,4 @@ This example creates a ffprobe object named `foo` inside the function `onProcess
 `}`
 
 **See also**  
-[Af2SharedObject.close](https://github.com/affluxis/af2_sscjs/wiki/Af2SharedObject.close)
+[Af2FFprobe.send](https://github.com/affluxis/af2_sscjs/wiki/Af2FFprobe.send)
