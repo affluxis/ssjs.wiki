@@ -9,7 +9,7 @@
 Method; executes a method on a ffmpeg instance.
 
 **Example**  
-This example calls the `Af2Ffmpeg.send` method to execute the command.
+This example calls the `Af2FFmpeg.send` method to execute the command.
 
-`var myFf = Af2Ffmpeg.get('foo');`  
+`var myFf = Af2FFmpeg.get('foo');`  
 `myFf.send('-y -i /opt/video.mp4 /opt/out.mp4');`
