@@ -1,4 +1,4 @@
-The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects provide an onStatus/onResult event handler that uses an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned. An information object has the following properties: `level`, `code`, and `descript`. All information objects have level and code properties, but only some have the description properties, and/or other properties, such as `name`. The following tables list the `code` and `level` properties as well as the meaning of each information object.
+The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, Af2SharedObject, and Af2Stream objects provide an onStatus/onResult event handler that uses an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned. An information object has the following properties: `level`, `code`, and `descript`. All information objects have level and code properties, but only some have the description properties, and/or other properties, such as `name`. The following tables list the `code` and `level` properties as well as the meaning of each information object.
 
 **Af2Application information objects**  
 `Af2FFmpeg.Command.Error`, error, FFmpeg execution failed.  
@@ -22,13 +22,15 @@ The Af2FFmpeg, Af2FFprobe, Af2File, Af2NetStream, and Af2SharedObject objects pr
 `Af2File.File.WriteText`, error, File write text failed.  
 
 `Af2NetStream.Play.Failed`, error, Playback failed for a reason other than listed.  
-`Af2NetStream.PLay.Start`, status, Play was started.  
-`Af2NetStream.PLay.Stop`, status, Play was stopped.  
+`Af2NetStream.Play.Start`, status, Play was started.  
+`Af2NetStream.Play.Stop`, status, Play was stopped.  
 `Af2NetStream.Publish.Failed`, error, Publish failed for a reason other than listed.  
 `Af2NetStream.Publish.Start`, status, Publishing has started.  
 `Af2NetStream.Record.Start`, status, Recording has started.  
 `Af2NetStream.Record.Stop`, status, Recording has stopped.  
 `Af2NetStream.Unpublish.Success`, status, Publishing has stopped.  
+`Af2Stream.Publish.Failed`, error, Publish failed for a reason other than listed.  
+`Af2Stream.Publish.Start`, status, Publishing has started.  
 `descript.audioCodec` - current audio codec of a playing/publishing stream.  
 `descript.info` - extra status information if any.  
 `descript.name` - playing/publishing stream name.  
