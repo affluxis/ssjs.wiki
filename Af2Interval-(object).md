@@ -1,0 +1,1 @@
+The Af2Interval object lets you handle server-side repetitive function calls. You can create an interval in server-side JavaScript by calling `Af2Interval.get`. A user can access multiple intervals at the same time, and there can be many Af2Interval objects active at the same time each containing their own repetitive periods.

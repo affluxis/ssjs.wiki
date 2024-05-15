@@ -1,1 +1,0 @@
-The Af2Timer object lets you handle server-side repetitive function calls. You can create a server-side timer in server-side JavaScript by calling `Af2Timer.get`. A user can access multiple timers at the same time, and there can be many Af2Timer objects active at the same time each containing their own repetitive periods.
