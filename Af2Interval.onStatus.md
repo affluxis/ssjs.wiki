@@ -1,5 +1,5 @@
 **Usage**  
-`myTimer.onStatus = function(infoObject) {`  
+`myInterval.onStatus = function(infoObject) {`  
   `// Your code here`  
 `}`
 
