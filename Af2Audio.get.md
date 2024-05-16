@@ -15,5 +15,5 @@ This example gets the incoming audio/video stream `foo` in an application instan
 
 `function onProcessCmd(cmd) {`  
   `var myAudio = Af2Audio.get('foo');`  
-  `myStream.play(address);`  
+  `myAudio.play(address);`  
 `}`  
