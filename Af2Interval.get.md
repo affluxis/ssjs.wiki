@@ -6,7 +6,7 @@
 `period` - An optional parameter to specify interval duration, in milliseconds. Default is 1,000 milliseconds or 1 second.
 
 **Returns**  
-A reference to an Interval instance.
+A reference to an interval instance.
 
 **Description**  
 Method (static); returns a reference to a Af2Interval object. If the requested object is not found, a new instance is created.  
