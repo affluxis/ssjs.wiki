@@ -1,0 +1,1 @@
+The Af2Timeout object lets you handle delayed server-side function calls. You can create a timeout in server-side JavaScript by calling `Af2Timeout.get`. A user can access multiple timeouts at the same time, and there can be many Af2Timeout objects active at the same time each containing their own delayed call.
