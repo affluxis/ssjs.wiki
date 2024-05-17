@@ -4,7 +4,7 @@ The **server.js** file is located at the root level of the conf directory and co
 * `Af2ServerZmqAddress` specifies the address of ØMQ/Protobuf channel for server communication.
 * `Af2StreamZmqAddress` specifies the address of ØMQ/Protobuf channel for Af2Stream object communication.
 * `Af2VideoZmqAddress` specifies the address of ØMQ/Protobuf channel for Af2Video object communication.
-* `FfmpegPath` specifies the path to the FFmpeg executabvle.
+* `FfmpegPath` specifies the path to the FFmpeg executable.
 * `Username` specifies the username of server root administrator.
 * `Password` specifies the password of server root administrator.
 * `VHostUsername` specifies the username of server console administrator.
