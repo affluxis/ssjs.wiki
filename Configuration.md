@@ -1,3 +1,7 @@
+The server.js file is located at the root level of the conf directory and contains the following properties:
+
+
+
 The application.js file contains the settings for application instances that will run on the server and contains the following properties:
 
 `{`  
