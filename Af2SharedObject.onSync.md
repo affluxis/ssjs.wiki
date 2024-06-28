@@ -1,5 +1,5 @@
 **Usage**  
-`vSo.onSync = function(list) {`  
+`so.onSync = function(list) {`  
   `return;`  
 `};`
 
