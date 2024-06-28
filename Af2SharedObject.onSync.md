@@ -1,5 +1,5 @@
 **Usage**  
-`Af2SharedObject.onSync = function(list) {`  
+`vSo.onSync = function(list) {`  
   `return;`  
 `};`
 
